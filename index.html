@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emanuel Messias — Developer Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" onclick="closeMobile()">Início</a>
+    <a href="#sobre" onclick="closeMobile()">Sobre</a>
+    <a href="#projetos" onclick="closeMobile()">Projetos</a>
+    <a href="#experiencia" onclick="closeMobile()">Formações</a>
+    <a href="#conquistas" onclick="closeMobile()">Conquistas</a>
+    <a href="#habilidades" onclick="closeMobile()">Habilidades</a>
+    <a href="#contato" onclick="closeMobile()">Contato</a>
+  </div>
+
+  <!-- HEADER -->
+  <header id="mainHeader">
+    <a href="#home" class="logo">EM.dev</a>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#experiencia">Formações</a>
+      <a href="#conquistas">Conquistas</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contato" class="nav-cta">Contato</a>
+    </nav>
+    <button class="hamburger" id="hamBtn" onclick="toggleMobile()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          Disponível para oportunidades
+        </div>
+        <h1 class="hero-name">
+          Emanuel<br><em>Messias</em>
+        </h1>
+        <div class="terminal-wrap">
+          <div class="term-bar">
+            <span class="term-dot r"></span>
+            <span class="term-dot y"></span>
+            <span class="term-dot g"></span>
+            <span class="term-file">portfolio.tsx</span>
+          </div>
+          <div class="term-body">
+            <div class="term-lines" id="termLines">
+              <div class="term-line"><span class="c-pr">›</span><span class="c-k">const </span><span class="c-v">dev</span><span class="c-p"> = </span><span class="c-s">"Emanuel Messias"</span><span class="c-p">;</span></div>
+              <div class="term-line"><span class="c-pr">›</span><span class="c-k">const </span><span class="c-v">role</span><span class="c-p"> = </span><span class="c-s">"Full Stack Developer"</span><span class="c-p">;</span></div>
+              <div class="term-line"><span class="c-pr">›</span><span class="c-k">const </span><span class="c-v">stack</span><span class="c-p"> = [</span><span class="c-s">"React"</span><span class="c-p">, </span><span class="c-s">"Node"</span><span class="c-p">, </span><span class="c-s">"Firebase"</span><span class="c-p">];</span></div>
+              <div class="term-line"><span class="c-pr">›</span><span class="c-cm">// 7º lugar — Desafio de Dados 2025 🚀</span></div>
+            </div>
+            <div class="term-typing-row">
+              <span class="term-prompt-git" id="gitPrompt">$</span>
+              <span class="term-typed" id="gitTyped"></span>
+              <span class="term-cursor"></span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a href="#projetos" class="btn-main">Ver Projetos →</a>
+          <a href="Curriculo/curriculo_emanuel2 (1).pdf" download="Emanuel_Araujo_Curriculo.pdf" class="btn-ghost">
+  Currículo
+</a>
+        </div>
+      </div>
+      <div class="hero-avatar">
+        <div class="avatar-zone">
+          <div class="orbit orbit-b"><div class="orbit-dot"></div></div>
+          <div class="orbit orbit-a"><div class="orbit-dot"></div></div>
+          <div class="avatar-ring"></div>
+          <div class="avatar-inner">
+            <img src="Images/FotosEmanuel/FotoProfissional.PNG" alt="Emanuel Messias" id="profilePhoto">
+          </div>
+          <span class="skill-pill sp1">React Dev</span>
+          <span class="skill-pill sp2">Node.js</span>
+          <span class="skill-pill sp3">Firebase</span>
+          <span class="skill-pill sp4">TypeScript</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SOBRE -->
+  <section class="section" id="sobre">
+    <p class="section-tag reveal">01 — Sobre</p>
+    <div class="about-grid">
+      <div>
+        <p class="about-lead reveal">Código, curiosidade e vontade de transformar ideias em realidade.</p>
+        <p class="about-text reveal" style="transition-delay:.08s">Sou <strong style="color:var(--text); font-weight:500;">Emanuel Messias Vieira de Araújo</strong>, estudante e desenvolvedor Full Stack em formação, atualmente concluindo o curso técnico em Desenvolvimento de Sistemas e participante do programa intensivo da <strong style="color:var(--accent); font-weight:500;">Alpha EdTech (Alpha Lumen Escola)</strong>.</p>
+        <p class="about-text reveal" style="transition-delay:.12s">Desenvolvo projetos que resolvem problemas reais, como o <strong style="color:var(--text); font-weight:500;">AstroLume</strong> (plataforma educacional gamificada) e o <strong style="color:var(--text); font-weight:500;">WASTECH</strong> (sistema inteligente de sustentabilidade — 7º lugar no Desafio de Dados 2025 da Fundação Telefônica Vivo).</p>
+        <p class="about-text reveal" style="transition-delay:.16s">Meu objetivo é me tornar um desenvolvedor completo, contribuindo para produtos tecnológicos que melhorem a educação, a sustentabilidade e a vida das pessoas.</p>
+        <div class="about-stats reveal" style="transition-delay:.2s">
+          <div class="stat-cell"><span class="stat-num">+3</span><span class="stat-label">Projetos entregues</span></div>
+          <div class="stat-cell"><span class="stat-num">2024</span><span class="stat-label">Início do Curso Técnico</span></div>
+          <div class="stat-cell"><span class="stat-num">6+</span><span class="stat-label">Tecnologias estudadas</span></div>
+          <div class="stat-cell"><span class="stat-num">∞</span><span class="stat-label">Vontade de aprender</span></div>
+        </div>
+      </div>
+      <div class="about-photo-col reveal-r">
+        <div class="about-img-wrap">
+          <img src="Images/FotosEmanuel/FotoProfissional2.PNG" alt="Emanuel Messias">
+          <div class="about-img-overlay"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- PROJETOS -->
+  <section class="section" id="projetos">
+    <p class="section-tag reveal">02 — Projetos</p>
+    <h2 class="section-title reveal">O que eu <span>construí</span></h2>
+    <div class="proj-carousel reveal">
+      <div class="proj-nav-row">
+        <span class="proj-counter"><strong id="projCurrent">01</strong> / <span id="projTotal">03</span></span>
+        <div class="proj-arrows">
+          <button class="proj-arrow" id="projPrev" onclick="projMove(-1)">←</button>
+          <button class="proj-arrow" id="projNext" onclick="projMove(1)">→</button>
+        </div>
+      </div>
+      <div class="proj-slides">
+        <div class="proj-track" id="projTrack">
+          <div class="proj-slide">
+            <div class="slide-img"><div class="slide-img-placeholder"><img src="Images/Projetos/AstroLume/capa.png" alt="AstroLume"></div><div class="slide-badge-wrap"><span class="slide-badge">Web App</span><span class="slide-badge active">Em desenvolvimento</span></div></div>
+            <div class="slide-info"><p class="slide-type">Projeto 01 — Educação</p><h3 class="slide-name">AstroLume</h3><p class="slide-desc">Plataforma educacional gamificada que integra Português e Matemática em uma experiência interativa inspirada na astronomia. Missões, desafios e mecânicas de jogo tornam o aprendizado mais acessível e envolvente.</p><div class="slide-tags"><span class="slide-tag">React</span><span class="slide-tag">Firebase</span><span class="slide-tag">Gamificação</span><span class="slide-tag">UI/UX</span></div><div class="slide-actions"><a href="https://astrolume-mobile.vercel.app/" class="slide-btn-primary">Ver projeto <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></a><a href="https://github.com/emanuel378/Astrolume_Mobile" class="slide-btn-secondary">GitHub →</a><a href="https://www.figma.com/proto/nm8lqRH6NDuSrXfWZZYKBu/AstroLumeMobile?node-id=31-59&page-id=0%3A1&starting-point-node-id=44%3A27&t=IGUPcxDFRM7Vtjnu-1" class="slide-btn-secondary">Figma →</a></div></div>
+          </div>
+          <div class="proj-slide">
+            <div class="slide-img"><div class="slide-img-placeholder"><img src="Images/Projetos/Wastech/logo.jpg" alt="WASTECH"></div><div class="slide-badge-wrap"><span class="slide-badge">Sistema Web</span><span class="slide-badge active">Lançado</span></div></div>
+            <div class="slide-info"><p class="slide-type">Projeto 02 — Sustentabilidade</p><h3 class="slide-name">WASTECH</h3><p class="slide-desc">Sistema inteligente que utiliza dados climáticos em tempo real para apoiar a sustentabilidade e gestão de resíduos. Conquistou o <strong style="color:var(--accent)">7º lugar no Desafio de Dados 2025</strong> da Fundação Telefônica Vivo.</p><div class="slide-tags"><span class="slide-tag">React</span><span class="slide-tag">Firestore</span><span class="slide-tag">APIs Climáticas</span></div><div class="slide-actions"><a href="https://wastech-react.vercel.app/" class="slide-btn-primary">Ver projeto <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></a><a href="#" class="slide-btn-secondary">GitHub →</a></div></div>
+          </div>
+          <div class="proj-slide">
+            <div class="slide-img"><div class="slide-img-placeholder"><img src="Images/Projetos/BibliotecaGames/Gemini_Generated_Image_ubhovbubhovbubho.png" alt="Biblioteca Games"></div><div class="slide-badge-wrap"><span class="slide-badge">Web App</span><span class="slide-badge active">Lançado</span></div></div>
+            <div class="slide-info"><p class="slide-type">Projeto 03 — Games</p><h3 class="slide-name">Biblioteca Games</h3><p class="slide-desc">Plataforma web que reúne uma galeria de jogos gratuitos usando React e FreeToGame API. Permite buscar, filtrar e visualizar jogos em cards com tela de detalhes.</p><div class="slide-tags"><span class="slide-tag">React</span><span class="slide-tag">FreeToGame API</span><span class="slide-tag">JavaScript</span><span class="slide-tag">Git</span></div><div class="slide-actions"><a href="https://biblioteca-games-nfcz.vercel.app/" class="slide-btn-primary">Ver projeto <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></a><a href="https://github.com/emanuel378/BibliotecaGames" class="slide-btn-secondary">GitHub →</a></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="proj-dots" id="projDots"></div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- FORMAÇÕES -->
+ <section class="section" id="experiencia">
+  <p class="section-tag reveal">03 — Formações</p>
+  <h2 class="section-title reveal">Onde me <span>formei</span></h2>
+  <div class="exp-list">
+
+    <div class="exp-item reveal">
+      <div>
+        <div class="exp-company">Alpha EdTech Escola</div>
+        <div class="exp-role">Aspirante a Desenvolvedor Full Stack</div>
+        <p class="exp-desc">Formação tecnológica imersiva com foco em desenvolvimento Full Stack, abrangendo front-end, back-end, banco de dados, lógica de programação, estruturas de dados, integração de APIs e metodologias ágeis. Projetos práticos, versionamento com Git e construção de portfólio profissional.</p>
+      </div>
+      <div><span class="exp-period">2026 — Atual</span></div>
+    </div>
+
+    <div class="exp-item reveal" style="transition-delay:.1s">
+      <div>
+        <div class="exp-company">EEEP Prof. Sebastião Vasconcelos Sobrinho</div>
+        <div class="exp-role">Técnico em Desenvolvimento de Sistemas</div>
+        <p class="exp-desc">Formação técnica em Desenvolvimento de Sistemas com foco em lógica de programação, front-end, back-end, banco de dados, algoritmos e desenvolvimento de aplicações web, com projetos práticos e bases sólidas em engenharia de software.</p>
+      </div>
+      <div><span class="exp-period">2024 — Atual</span></div>
+    </div>
+
+    <div class="exp-item reveal" style="transition-delay:.2s">
+      <div>
+        <div class="exp-company">Akad</div>
+        <div class="exp-role">Fullstack Developer</div>
+        <p class="exp-desc">Formação full stack com prática em programação, versionamento, construção de aplicações e fundamentos de tecnologia.</p>
+      </div>
+      <div><span class="exp-period">Dez 2025 — Fev 2026</span></div>
+    </div>
+
+    <div class="exp-item reveal" style="transition-delay:.3s">
+      <div>
+        <div class="exp-company">Rocketseat</div>
+        <div class="exp-role">Fundamentos de React (Micro-certificação)</div>
+        <p class="exp-desc">Componentes, estados, propriedades, JSX, hooks, Context API, Tailwind e renderização condicional. Projeto prático aplicado.</p>
+      </div>
+      <div><span class="exp-period">Fev 2026</span></div>
+    </div>
+
+    <div class="exp-item reveal" style="transition-delay:.4s">
+      <div>
+        <div class="exp-company">AWS Academy</div>
+        <div class="exp-role">Cloud Foundations (Graduate)</div>
+        <p class="exp-desc">Fundamentos de computação em nuvem: infraestrutura cloud, redes virtuais (VPC), armazenamento e serviços essenciais da AWS.</p>
+      </div>
+      <div><span class="exp-period">Fev — Mar 2026</span></div>
+    </div>
+
+  </div>
+</section>
+
+  <div class="divider"></div>
+
+  <!-- CONQUISTAS -->
+  <section class="section" id="conquistas">
+    <p class="section-tag reveal">04 — Conquistas</p>
+    <h2 class="section-title reveal">Além da <span>sala de aula</span></h2>
+    <div class="conquistas-grid">
+      <div class="conquista-card"><div class="conquista-img"><img src="Images/Conquista/Desafio Dados/Premiação.png" alt="Desafio de Dados Telefônica"><div class="conquista-img-overlay"></div><span class="conquista-rank gold">🏆 7º Lugar</span><span class="conquista-year">2025</span></div><div class="conquista-body"><span class="conquista-icon">7°</span><p class="conquista-evento">Fundação Telefônica Vivo</p><h3 class="conquista-titulo">Desafio de Dados 2025</h3><p class="conquista-desc">O WASTECH conquistou o 7º lugar entre dezenas de equipes de todo o Brasil, unindo tecnologia e sustentabilidade em uma solução real de impacto ambiental.</p></div></div>
+      <div class="conquista-card"><div class="conquista-img"><img src="Images/Conquista/Escola42/42SP.png" alt="42 São Paulo"><div class="conquista-img-overlay"></div><span class="conquista-rank highlight">✦ Visita Técnica</span><span class="conquista-year">2025</span></div><div class="conquista-body"><span class="conquista-icon">42</span><p class="conquista-evento">42 São Paulo</p><h3 class="conquista-titulo">Escola de Programação 42 SP</h3><p class="conquista-desc">Visita e imersão na 42 SP, uma das escolas de programação mais inovadoras do mundo — sem professores, sem aulas, com aprendizado peer-to-peer e projetos reais.</p></div></div>
+      <div class="conquista-card"><div class="conquista-img"><img src="Images/Conquista/TechSummit/techsummit.png" alt="Siara Tech Summit"><div class="conquista-img-overlay"></div><span class="conquista-rank silver">★ Participante</span><span class="conquista-year">2025</span></div><div class="conquista-body"><span class="conquista-icon">ST</span><p class="conquista-evento">Evento de Tecnologia</p><h3 class="conquista-titulo">Siara Tech Summit</h3><p class="conquista-desc">Participação no Siara Tech Summit, conectando com profissionais, startups e tendências do ecossistema de tecnologia e inovação do Ceará e do Brasil.</p></div></div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- HABILIDADES -->
+  <section class="section" id="habilidades">
+    <p class="section-tag reveal">05 — Habilidades</p>
+    <h2 class="section-title reveal">Stack <span>técnica</span></h2>
+    <div class="skills-tabs-wrap reveal">
+      <div class="skills-tabs">
+        <button class="skills-tab active" onclick="switchSkillTab('frontend')">Front-end</button>
+        <button class="skills-tab" onclick="switchSkillTab('backend')">Back-end</button>
+        <button class="skills-tab" onclick="switchSkillTab('database')">Banco de Dados</button>
+        <button class="skills-tab" onclick="switchSkillTab('tools')">Ferramentas</button>
+      </div>
+      <div class="skills-panel active" id="skillpanel-frontend"></div>
+      <div class="skills-panel" id="skillpanel-backend"></div>
+      <div class="skills-panel" id="skillpanel-database"></div>
+      <div class="skills-panel" id="skillpanel-tools"></div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CONTATO -->
+  <section class="section" id="contato">
+    <p class="section-tag reveal">06 — Contato</p>
+    <div class="contact-grid">
+      <div>
+        <h2 class="contact-big reveal">Vamos construir algo juntos?</h2>
+        <p class="contact-sub reveal" style="transition-delay:.08s">Aberto a conversas sobre projetos, oportunidades de estágio ou simplesmente trocar ideias sobre tecnologia.</p>
+        <div class="contact-links reveal" style="transition-delay:.12s">
+          <a href="mailto:emanuelmvieira10@gmail.com" class="contact-link"><div class="contact-link-left"><div class="contact-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div><div><strong>E-mail</strong><span class="contact-link-label">emanuelmvieira10@gmail.com</span></div></div><span class="contact-link-arrow">↗</span></a>
+          <a href="https://github.com/emanuel378" target="_blank" class="contact-link"><div class="contact-link-left"><div class="contact-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg></div><div><strong>GitHub</strong><span class="contact-link-label">github.com/emanuel378</span></div></div><span class="contact-link-arrow">↗</span></a>
+          <a href="https://www.linkedin.com/in/emanuel-messias-5b5259328/" target="_blank" class="contact-link"><div class="contact-link-left"><div class="contact-icon" style="background:rgba(10,102,194,.08); border-color:rgba(10,102,194,.2);"><svg width="18" height="18" viewBox="0 0 24 24" fill="#0A66C2"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></div><div><strong>LinkedIn</strong><span class="contact-link-label">Emanuel Messias</span></div></div><span class="contact-link-arrow">↗</span></a>
+          <a href="https://www.instagram.com/code_edev?igsh=MTBjZTJpeXRxZ3pjaw==" target="_blank" class="contact-link"><div class="contact-link-left"><div class="contact-icon" style="background:rgba(225,48,108,.08); border-color:rgba(225,48,108,.2);"><svg width="18" height="18" viewBox="0 0 24 24" fill="url(#ig-grad)"><defs><linearGradient id="ig-grad" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#f09433"/><stop offset="25%" stop-color="#e6683c"/><stop offset="50%" stop-color="#dc2743"/><stop offset="75%" stop-color="#cc2366"/><stop offset="100%" stop-color="#bc1888"/></linearGradient></defs><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div><div><strong>Instagram</strong><span class="contact-link-label">@code_edev</span></div></div><span class="contact-link-arrow">↗</span></a>
+        </div>
+      </div>
+      <div class="form-wrap reveal-r" style="transition-delay:.1s">
+        <div class="form-title">Envie uma mensagem</div>
+        <div class="field"><label>Nome</label><input type="text" id="fName" placeholder="Seu nome completo"></div>
+        <div class="field"><label>E-mail</label><input type="email" id="fEmail" placeholder="seu@email.com"></div>
+        <div class="field"><label>Mensagem</label><textarea id="fMsg" placeholder="Fale sobre seu projeto ou oportunidade…"></textarea></div>
+        <button class="btn-send" onclick="sendMsg()">Enviar mensagem →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-copy">© <span id="year"></span> Emanuel Messias Vieira de Araújo</span>
+    <div class="footer-right"><span class="footer-dot"></span><span style="font-family:var(--font-m); font-size:11px; letter-spacing:.08em;">Disponível para oportunidades</span></div>
+  </footer>
+
+  <!-- ✅ ORDEM CORRETA: EmailJS SDK primeiro, depois o seu script -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+</html>
